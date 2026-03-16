@@ -104,9 +104,3 @@ medtrack_dualmode/
 
 ---
 
-## Resume bullets you can claim (after you deploy AWS mode once)
-- Designed and deployed a serverless ingestion + query layer with **API Gateway, Lambda, DynamoDB** using **CDK (IaC)**.
-- Implemented alert workflows and threshold policies; built React dashboard consuming AWS APIs.
-- Built dual-mode architecture: local WebSocket dev loop, cloud deployment for production-like behavior.
-
-If you want to extend to **AppSync subscriptions**, **IoT Core**, or **SNS**, those can be added on top of this foundation.
