@@ -1,0 +1,5 @@
+{
+  "mode": "aws",
+  "apiBase": "https://REPLACE_ME.execute-api.us-east-1.amazonaws.com",
+  "pollMs": 2000
+}

@@ -1,0 +1,6 @@
+{
+  "mode": "local",
+  "apiBase": "http://localhost:8000",
+  "wsUrl": "ws://localhost:8000/ws",
+  "pollMs": 0
+}
